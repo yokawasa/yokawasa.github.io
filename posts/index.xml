@@ -6,7 +6,17 @@
     <description>Recent content in Posts on unofficialism</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 28 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://yokawasa.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://yokawasa.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>claude-cross-review: An Agent Skill that asks Claude Code to review your work from Codex</title>
+      <link>https://yokawasa.github.io/posts/claude-cross-review-en/</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://yokawasa.github.io/posts/claude-cross-review-en/</guid>
+      <description>I built an Agent Skill, claude-cross-review, that lets Codex ask Claude Code for a code review. Claude Code reads the diff you select and returns its findings. Codex then checks those findings against your local code and tests. You can read the results in chat, or leave them as review comments on a pull request.
+What it does and why it helps After Codex implements a change, I sometimes want a different model to look at the diff.</description>
+    </item>
+    
     <item>
       <title>An unofficial tab completion for the Postman CLI</title>
       <link>https://yokawasa.github.io/posts/postman-cli-completion/</link>
