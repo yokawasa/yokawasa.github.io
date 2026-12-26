@@ -2,6 +2,7 @@
 author: Yoichi Kawasaki
 date: "2026-12-26T00:00:00Z"
 published: true
+images: ['/assets/20261226-claude-cross-review-ogp.png']
 status: publish
 tags:
 - agent-skills
@@ -10,6 +11,8 @@ tags:
 - code-review
 title: "claude-cross-review: An Agent Skill that asks Claude Code to review your work from Codex"
 ---
+
+![](/assets/20261226-claude-cross-review-ogp.png)
 
 I built an Agent Skill, [claude-cross-review](https://github.com/yokawasa/agent-skills/tree/main/skills/claude-cross-review), that lets Codex ask Claude Code for a code review.
 Claude Code reads the diff you select and returns its findings. Codex then checks those findings against your local code and tests.
