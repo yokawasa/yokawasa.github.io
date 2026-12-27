@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="archive">
+  <h1>Search</h1>
+  <label for="query">Search essays, talks, and projects</label>
+  <input id="query" type="search" autofocus autocomplete="off">
+  <p role="status" id="status"></p>
+  <div id="results"></div>
+  <noscript>Search needs JavaScript. <a href="/posts/">Browse the archive</a>.</noscript>
+</section>
+<script src="/search.js" defer></script>
+{{ end }}

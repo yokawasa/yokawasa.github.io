@@ -1,30 +1,21 @@
 ---
-title: "About"
-date: 2023-01-24T23:12:10+09:00
-draft: false
-hideMeta: true
-ShowBreadCrumbs: false
-ShowPostNavLinks: false
-showtoc: false
+title: About
+description: "I’m Yoichi Kawasaki, a software engineer and technology evangelist at Postman in Japan."
 ---
+I’m Yoichi Kawasaki. I work as a technology evangelist at Postman in Japan. I spend a lot of time thinking about what happens when someone other than the person who designed an API tries to use it. These days, that someone might be building an AI agent.
 
-Random notes by Yoichi Kawasaki
+I’ve worked on the platform behind ZOZOTOWN at ZOZO, on cloud architecture at Microsoft, and on distributed systems at Yahoo! JAPAN. I studied business at the University of Georgia in Athens.
 
----
-## Author's Bio
+Away from the keyboard, I like hiking in the Japanese Alps.
 
-`Yoichi Kawasaki` (`川崎 庸市` in Japanese) is currently a tech lead site reliability engineer at ZOZO, inc. He is responsible for leading ZOZOTOWN microservice platform SRE team and delivering service reliability. Prior to joining ZOZO, inc., he worked as a solutions architect at Microsoft and responsible for leading technical engagements to win based on solutions leveraging the Microsoft Azure and OSS with a specialization in cloud native application architecture and development. Prior to Microsoft, he worked as a software engineer at Yahoo! JAPAN and engaged with development of many large distributed sytems. He has a BBA degree from the University of Georgia, Athens GA.
+## Why I write here
 
-My recent publications and talks can be found at [this page](/works)
+A few lines of code can tell you what I built. They rarely tell you what I kept getting wrong, or why I thought it was worth fixing.
 
-## Links
+[unofficialism](/posts/) is where I write that part down. When I write a tutorial in Japanese, I use this space to explain the decisions in English. You can follow the argument here and use the Japanese article for the step-by-step details.
 
-- Codes on [GitHub](https://github.com/yokawasa)
-- Tweets on [Twitter](https://twitter.com/yokawasa)
-- Profile on [LinkedIn](https://www.linkedin.com/in/yokawasa/)
-- Slides on [SpeakerDeck](https://speakerdeck.com/yokawasa), [Slideshare](https://www.slideshare.net/yokawasa/presentations)
-- Articles on this [Blog](/posts), [Qitta](https://qiita.com/yokawasa)
-- Email: `yokawasa [at] gmail.com`
+## Find me elsewhere
 
+I publish code on [GitHub](https://github.com/yokawasa) and slides on [Speaker Deck](https://speakerdeck.com/yokawasa) and [SlideShare](https://www.slideshare.net/yokawasa/presentations).
 
-
+You can reach me on [LinkedIn](https://www.linkedin.com/in/yokawasa/), [X](https://x.com/yokawasa), or by email at `yokawasa [at] gmail.com`. I write here in a personal capacity.

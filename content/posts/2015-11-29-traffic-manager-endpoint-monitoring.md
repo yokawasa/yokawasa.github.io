@@ -10,7 +10,9 @@ images: ["/assets/20151129-AzureTrafficManagerMonitoring.jgp"]
 tags:
 - TrafficManager
 - DNS
-title: 今一度Traffic Managerのエンドポイント監視について
+title: "How long does Traffic Manager failover take?"
+description: "A failed health probe and the last request to an unhealthy endpoint can be minutes apart. I wanted to account for that gap."
+english: "In the configuration I studied, the probes could take up to 120 seconds to mark a failure. A client could still have a DNS answer cached for another 300 seconds. Both intervals mattered when estimating how long users might see the problem."
 ---
 
 Azureが提供するDNSによるトラフィックルーティングサービスであるTraffic Managerについて、既にAzure利用ユーザに使い尽くされて新鮮味に欠けるサービスではあるものの、そのエンドポイント監視はTraffic Managerを扱う上でとても重要なことなので今一度そのルールについて整理したい。

@@ -13,7 +13,9 @@ tags:
 - CosmosDB
 - Javascript
 - SPA
-title: Developing Full Managed Search Application in Azure
+title: "Building a managed search application on Azure"
+description: "After my Azure webinar I wanted readers to be able to follow a search all the way from a stored document to the results in a browser."
+english: "The sample links the data source, the search index, and a JavaScript interface. By changing the interface independently, you can see which parts of the search experience come from the index and which come from the application."
 ---
 
 これは9/29 Azure Web Seminar 「Azure サービスを活用して作るフルマネージドな全文検索アプリケーション」のフォローアップ記事です。なかなか暇ができず少々時間が経過してしまいました。

@@ -9,6 +9,9 @@ tags:
 - claude
 - codex
 - code-review
+featured: true
+linkTitle: "Why I ask Claude to review Codex’s work"
+description: "Even when the tests pass, I want a second opinion on the assumptions behind a change. Then I want to check that opinion against the code."
 title: "claude-cross-review: An Agent Skill that asks Claude Code to review your work from Codex"
 ---
 

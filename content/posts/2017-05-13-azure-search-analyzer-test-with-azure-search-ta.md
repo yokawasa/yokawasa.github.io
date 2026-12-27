@@ -10,7 +10,9 @@ images: ["/assets/20170513-azure-search-ta-capture.jpg"]
 tags:
 - AzureSearch
 - analyzer
-title: Azure Search Text Analyzer Tools - azure-search-ta
+title: "Why didn’t Azure Search find that word?"
+description: "When a search misses an obvious match, I want to see the tokens the analyzer actually produced."
+english: "I built a small web interface and a command-line tool around the analyzer API. Comparing the tokens for a document and a query made it easier to explain a missed match and choose an analyzer."
 ---
 
 Azure Searchのアナライザーによるテキスト解析結果を出力する（だけの）ツールを作ってみたのでここで紹介します。その名も[azure-search-ta](https://github.com/yokawasa/azure-search-ta)（ta=**T**est **A**nalyzer）。中身はAzure Searchの[Analyzer API](https://docs.microsoft.com/en-us/azure/search/search-api-2015-02-28-preview#test-analyzer)の出力結果を整形して表示させていているだけの単純なものでありますが、Azure Searchの全文検索チューニングやキーワードにヒットしない原因調査をする際には役に立つと思ってます。「どうしてこのキーワードがひっかからないの？」を突き詰めるには最終的にアナライザのテキスト解析結果と突き合わせる必要があるのと、アナライザーを選択する際にテキスト解析が視覚化されていると判断しやすいだろうと。ツールは2種類で （１）Web UIツールと（２）コマンドラインツール

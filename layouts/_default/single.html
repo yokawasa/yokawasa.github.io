@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ $post := eq .Section "posts" }}
+<article class="page">
+  {{ if $post }}
+  <div class="byline"><a href="/posts/">unofficialism</a> · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time> {{ if not .Params.english }}· {{ .ReadingTime }} min read{{ end }}</div>
+  {{ end }}
+  <h1>{{ .LinkTitle }}</h1>
+  {{ if and $post .Description (not .Params.english) }}<p class="standfirst">{{ .Description }}</p>{{ end }}
+  <div class="prose">
+    {{ with .Params.english }}
+      <p>{{ $.Description }}</p>
+      <p>{{ . }}</p>
+      <details class="original" id="original">
+        <summary>Original article in Japanese</summary>
+        <div lang="ja">{{ $.Content }}</div>
+      </details>
+    {{ else }}
+      {{ if and $post (gt .WordCount 550) .Fragments.Headings }}
+      <details class="contents"><summary>On this page</summary>{{ .TableOfContents }}</details>
+      {{ end }}
+      {{ .Content }}
+    {{ end }}
+    {{ with .Params.japanese }}
+    <aside class="sources">
+      <h2>Walkthroughs in Japanese</h2>
+      <ol>{{ range . }}<li><a href="{{ .url }}" hreflang="ja">{{ .title }}</a></li>{{ end }}</ol>
+    </aside>
+    {{ end }}
+  </div>
+  {{ if $post }}
+  <div class="topics">{{ range .GetTerms "tags" }}<a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}</div>
+  <a class="action" href="/posts/">← All writing</a>
+  {{ end }}
+</article>
+{{ end }}

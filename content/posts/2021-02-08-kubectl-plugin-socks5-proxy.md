@@ -149,6 +149,6 @@ The --proxy-server="socks5://yourproxy:1080" flag tells Chrome to send all http:
 
 Now you are ready to access Services or Pods in the Kubernetes cluster with your Chrome browser
 
-![](assets/20210208-chrome-socks5-proxy.png)
+![](/assets/20210208-chrome-socks5-proxy.png)
 
 Enjoy the plugin!!

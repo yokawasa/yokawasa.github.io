@@ -14,7 +14,9 @@ tags:
 - Crawler
 - pydocumentdb
 - feedparser
-title: DocumentDB Python SDKとfeedparserで作る簡易クローラー
+title: "An RSS crawler with Python and DocumentDB"
+description: "I wanted a collection of real articles that I could reuse for search experiments. The Japanese Azure blog already exposed them as a feed."
+english: "I used feedparser to extract the fields I needed, then stored each entry as a document using the Python SDK. Keeping the records allowed me to experiment with indexing without crawling the feed again."
 ---
 
 DocumentDB Python SDKとfeedparserを使って簡易クローラーを作りましょうというお話。ここではDocumentDBをクローリング結果の格納先データストアとして使用する。クロール対象は[Azure日本語ブログ](http://blogs.msdn.com/b/windowsazurej/)の[RSSフィード](http://blogs.msdn.com/b/windowsazurej/atom.aspx)、これをfeedparserを使ってドキュメント解析、必要データの抽出、そしてその結果を今回使用するpydocumentdbというDocumentDB Python SDKを使ってDocumentDBに格納するというワークフローになっている。

@@ -14,7 +14,9 @@ tags:
 - AzureMediaIndexer
 - Speech-to-Text
 - AzureMediaAnalytics
-title: Speech-To-Text with Azure Media & Cognitive Services
+title: "Searching video by what people say"
+description: "A transcript can tell me that a word occurs somewhere in a recording. I wanted search to take me to the moment someone said it."
+english: "I indexed speech recognition output with its caption timings. A matching caption then supplied both the text for the search result and the playback position."
 ---
 
 ビデオコンテンツを音声認識エンジンでテキスト化してそれを元にスピーチ検索するデモコンテンツを紹介したい。これは過去にde:code2016というマイクロソフトの開発者向けイベントで行ったブレイクアウトセッション「[DEV-18: Azure Search Deep Dive](https://channel9.msdn.com/Events/de-code/2016/DEV-018)」にて紹介したビデオコンテンツのスピーチ検索デモを簡略化して再利用しやすいものにしたものである。

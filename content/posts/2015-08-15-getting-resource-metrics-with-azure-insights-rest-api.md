@@ -15,7 +15,9 @@ tags:
 - monitoring
 - AzureInsights
 - AppServices
-title: Azure Insights REST APIを使ってAzure各リソースのメトリックを抽出する
+title: "Reading resource metrics through the Azure Insights REST API"
+description: "When I wanted to collect metrics across different Azure resources, the first question was which measurements each resource exposed."
+english: "I used Resource Explorer to inspect the available definitions before requesting the values through the REST API. That let me build a query from the resource’s own metric names."
 ---
 
 ## ARMとAzure Insights API

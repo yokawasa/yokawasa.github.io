@@ -16,7 +16,9 @@ tags:
 - Istio
 - Open Service Broker
 - Helm
-title: Kubernetes x PaaS コンテナアプリケーションのNoOpsへの挑戦 (Japan Container Days v18.04)
+title: "What can a Kubernetes team hand off to a managed service?"
+description: "At Japan Container Days I asked how much operational work a team could avoid when its application needed a database."
+english: "The demo used Open Service Broker for Azure to provision a managed MySQL instance from Kubernetes. It separated the application’s request for a database from the work of operating the database itself."
 ---
 
 先日、4月19日に開催された[Japan Container Days v18.04](https://containerdays.jp/)にて「Kubernetes x PaaS &ndash; コンテナアプリケーションのNoOpsへの挑戦」というタイトルでセッションを担当させていただいた。その名の通りメインがKubernetesで、KubernetesアプリケーションにおいてNoOps（運用レス）を目指すためのにどういった工夫ができるのか、どういったものを活用していけばよいのか、という内容です。このブログではJapan Container Daysでの発表に使用したスライドの共有とセッションに中のサンプルやデモについて補足させていただく。

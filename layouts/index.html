@@ -1,0 +1,30 @@
+{{ define "main" }}
+{{ $posts := (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+{{ $selection := where $posts "Params.featured" true }}
+{{ $lead := first 1 ($selection | default $posts) }}
+{{ range $lead }}
+<section class="lead">
+  <div>
+    <div class="kicker"><a href="/posts/">unofficialism</a><span class="label">{{ if $selection }}Featured essay{{ else }}Latest essay{{ end }}</span></div>
+    <h1><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h1>
+    <p>{{ .Description | default (.Summary | plainify | truncate 175) }}</p>
+    <a class="read" href="{{ .RelPermalink }}">Read the essay <span aria-hidden="true">→</span></a>
+  </div>
+  <img src="/ridgeline.webp" width="1536" height="1024" fetchpriority="high" alt="">
+</section>
+{{ end }}
+<section aria-labelledby="more">
+  <div class="section-head">
+    <h2 id="more">Recent writing</h2>
+    <a class="action" href="/posts/">All writing <span aria-hidden="true">→</span></a>
+  </div>
+  {{ range first 3 (complement $lead $posts) }}
+    {{ partial "entry.html" . }}
+  {{ end }}
+</section>
+<section class="author">
+  <h2>About the author</h2>
+  {{ .Content }}
+  <a class="action" href="/about/">More about me <span aria-hidden="true">→</span></a>
+</section>
+{{ end }}

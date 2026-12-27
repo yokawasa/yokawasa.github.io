@@ -14,7 +14,9 @@ tags:
 - SOCKS
 - AzureVNET
 - VPN
-title: SOCKSプロキシを経由したAzure VNETプライベートリソースへのアクセス
+title: "Reaching private Azure resources through a SOCKS proxy"
+description: "An administration page on a private network needs to be reachable by its operator. It can still keep a private address."
+english: "In this setup an SSH connection to a host on the virtual network carried traffic for local clients configured to use a SOCKS proxy. I could use the same path for a shell session and a browser."
 ---
 
 UPDATED 2017-03-22: Added SOCKS Proxy Configuration for Internet Explorer

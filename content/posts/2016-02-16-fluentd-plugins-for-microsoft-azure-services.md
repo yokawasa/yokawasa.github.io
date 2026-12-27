@@ -22,7 +22,7 @@ title: fluentd plugins for Microsoft Azure Services
 
 UPDATED:
 
-- 2016-12-10: Added [fluent-plugin-azure-loganalytics](https://yokawasa.github.io/fluent-plugin-azure-loganalytics/) to the list
+- 2016-12-10: Added [fluent-plugin-azure-loganalytics](https://github.com/yokawasa/fluent-plugin-azure-loganalytics) to the list
 - 2016-11-23: Added [fluent-plugin-azurefunctions](https://yokawasa.github.io/fluent-plugin-azurefunctions/) to the list
 
 Here is a list of [fluentd](http://www.fluentd.org/) plugins for Microsoft Azure Services. 

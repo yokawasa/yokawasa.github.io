@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+  {{ $description := .Description | default site.Params.description }}
+  <meta name="description" content="{{ $description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ $description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ (index (.Params.images | default (slice "ridgeline.webp")) 0) | absURL }}">
+  <link rel="alternate" type="application/rss+xml" title="unofficialism" href="{{ "index.xml" | relURL }}">
+  <link rel="icon" href="/book.svg">
+  <link rel="preload" href="/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  {{ $css := resources.Get "manuscript.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="name" href="/"><img src="/book.svg" width="38" height="35" alt="">{{ site.Title }}</a>
+    <nav aria-label="Main">
+      {{ range site.Menus.main }}
+      <a href="{{ .URL }}" {{ if hasPrefix $.RelPermalink .URL }}aria-current="{{ if eq .URL $.RelPermalink }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+      <a class="search" href="/search/" aria-label="Search">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>
+      </a>
+    </nav>
+  </header>
+  <main id="main">{{ block "main" . }}{{ end }}</main>
+  <footer>
+    <span>© {{ now.Year }} Yoichi Kawasaki</span>
+    <nav aria-label="More"><a href="/tags/">Tags</a><a href="https://github.com/yokawasa">GitHub</a><a href="https://speakerdeck.com/yokawasa">Speaker Deck</a><a href="/index.xml">RSS</a></nav>
+  </footer>
+</body>
+</html>

@@ -9,7 +9,9 @@ status: publish
 tags:
 - Python
 - openssh
-title: Making SSH lives in Azure easier with azuresshconfig
+title: "Keeping my SSH configuration in sync with Azure"
+description: "Every time a virtual machine changed its IP address I had to update my SSH configuration. Azure already knew the new address."
+english: "I wrote azuresshconfig to read the VM inventory and update the host entries. I could keep connecting by name even as the addresses changed."
 ---
 
 UPDATED 2016-10-31: paramsオプション + Bash Completion追加

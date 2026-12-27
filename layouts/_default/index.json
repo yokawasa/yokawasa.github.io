@@ -1,0 +1,5 @@
+{{- $pages := slice -}}
+{{- range where site.RegularPages "Layout" "ne" "search" -}}
+  {{- $pages = $pages | append (dict "title" .Title "short" .LinkTitle "content" .Plain "summary" .Description "english" .Params.english "permalink" .RelPermalink "tags" .Params.tags) -}}
+{{- end -}}
+{{- $pages | jsonify -}}

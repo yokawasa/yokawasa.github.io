@@ -13,7 +13,9 @@ tags:
 - Elasticsearch
 - Kibana
 - ElasticStack
-title: ARMテンプレートを使って3分でAzure上にElasticsearchクラスタを構築する
+title: "Deploying Elasticsearch on Azure with an ARM template"
+description: "A search cluster is easier to experiment with when you can recreate it. I used an Azure Resource Manager template to record how the resources fit together."
+english: "The template described the infrastructure, while the deployment command supplied the settings for an individual run. That made it possible to repeat the setup and inspect the deployment status from the command line."
 ---
 
 これは[Elasticsearch Advent Calendar 2015](http://qiita.com/advent-calendar/2015/elasticsearch)の17日目のエントリー

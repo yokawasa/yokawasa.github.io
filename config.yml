@@ -1,143 +1,24 @@
 baseURL: "https://yokawasa.github.io/"
-canonifyurls: true
-publishDir : "public"
-title: "unofficialism"
-paginate: 20
+title: Yoichi Kawasaki
+languageCode: en
+# Keep the bundled PaperMod fallbacks for the feeds and Markdown images.
 theme: PaperMod
-
-enableEmoji : true
+paginate: 20
+enableEmoji: true
 enableRobotsTXT: true
-
-buildDrafts: false
-buildFuture: false
-buildExpired: false
-
 minify:
-    disableXML: true
-    minifyOutput: true
-
-# Jekyll-style date and slug from filename
-# https://gohugo.io/getting-started/configuration/#configure-front-matter
+  disableXML: true
+  minifyOutput: true
 frontmatter:
-    date: [":filename", ":default", ":fileModTime"]
-
-# Search output
-# https://github.com/adityatelange/hugo-PaperMod/wiki/Features#search-page
+  date: [":filename", ":default", ":fileModTime"]
 outputs:
-    home: [HTML,RSS,JSON]
-    #home:
-    #  - HTML
-    #  - RSS
-    #  - JSON # is necessary
-
+  home: [HTML, RSS, JSON]
 params:
-    env: production # to enable google analytics, opengraph, twitter-cards and schema.
-    description: "Yoichi Kawasaki yokawasa.github.io"
-    keywords: [Blog, Yoichi Kawasaki]
-    author: Yoichi Kawasaki 
-    # author: ["Me", "You"] # multiple authors
-    DateFormat: "January 2, 2006"
-    defaultTheme: auto # dark, light
-    disableThemeToggle: false
-
-    ShowReadingTime: true
-    ShowShareButtons: true
-    ShareButtons: [twitter,linkedin,reddit,facebook]
-    ShowPostNavLinks: true
-    ShowBreadCrumbs: true
-    ShowCodeCopyButtons: true
-
-    disableSpecial1stPost: false
-    disableScrollToTop: false
-    comments: false
-    hidemeta: false
-    hideSummary: false
-    showtoc: true
-    tocopen: true
-
-    assets:
-        # disableHLJS: true # to disable highlight.js
-        # disableFingerprinting: true
-        #favicon: "Thinking_Face_Emoji_large.png"
-        #favicon16x16: "Thinking_Face_Emoji_large.png"
-        #favicon32x32: "Thinking_Face_Emoji_large.png"
-        #apple_touch_icon: "Thinking_Face_Emoji_large.png"
-        #safari_pinned_tab: "Thinking_Face_Emoji_large.png"
-        favicon: "profile.png"
-        favicon16x16: "profile.png"
-        favicon32x32: "profile.png"
-        apple_touch_icon: "profile.png"
-        safari_pinned_tab: "profile.png"
-
-    labe:
-        text: "unofficialism"
-        # icon: Thinking_Face_Emoji_large.png
-        iconHeight: 35
-
-    # profile-mode
-    profileMode:
-        enabled: true # needs to be explicitly set
-        # title: "Yoichi Kawasaki"
-        # subtitle: "Software Engineer, NoOps Practitioner"
-        title: "unofficialism"
-        subtitle: "Random notes by Yoichi Kawasaki"
-        #### Removed profile image for now
-        # imageUrl: "profile.png"
-        # imageWidth: 200
-        # imageHeight: 200
-        # imageTitle: my image
-        #### ENd of removed profile image section
-        #buttons:
-        #  - name: posts
-        #    url: posts
-        #  - name: works
-        #    url: works
-        #  - name: slides
-        #    url: https://speakerdeck.com/yokawasa
-        #  - name: books
-        #    url: "https://amzn.to/3J0OSgb"
-
-    socialIcons:
-        - name: twitter
-          url: "https://twitter.com/yokawasa"
-        - name: github
-          url: "https://github.com/yokawasa"
-        - name: linkedin
-          url: "https://www.linkedin.com/in/yokawasa/"
-        - name: rss
-          url: "index.xml"
-
-    cover:
-        hidden: true # hide everywhere but not in structured data
-        hiddenInList: true # hide on list pages and home
-        hiddenInSingle: true # hide on single page
-
-    editPost:
-        URL: "https://github.com/yokawasa/yokawasa.github.io/tree/master/content"
-        Text: "Suggest Changes" # edit text
-        appendFilePath: true # to append file path to Edit link
-
-    # for search
-    # https://fusejs.io/api/options.html
-    fuseOpts:
-        isCaseSensitive: false
-        shouldSort: true
-        location: 0
-        distance: 1000
-        threshold: 0.4
-        minMatchCharLength: 0
-        keys: ["title", "permalink", "summary", "content"]
+  author: Yoichi Kawasaki
+  description: "Essays by Yoichi Kawasaki on API design, AI agents, and the software I build. Talks, books, and open source projects."
 menu:
-    main:
-        - identifier: posts
-          name: posts
-          url: posts
-          weight: 10
-        - name: search
-          url: search/
-          weight: 20 
-        - identifier: tags
-          name: tags
-          url: tags/
-          weight: 25
-
+  main:
+    - {name: Writing, url: /posts/, weight: 10}
+    - {name: Talks, url: /works/, weight: 20}
+    - {name: Projects, url: /projects/, weight: 30}
+    - {name: About, url: /about/, weight: 40}
