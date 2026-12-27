@@ -19,6 +19,5 @@ params:
 menu:
   main:
     - {name: Writing, url: /posts/, weight: 10}
-    - {name: Talks, url: /works/, weight: 20}
     - {name: Projects, url: /projects/, weight: 30}
     - {name: About, url: /about/, weight: 40}

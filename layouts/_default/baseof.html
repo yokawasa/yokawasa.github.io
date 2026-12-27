@@ -10,7 +10,7 @@
   <meta property="og:title" content="{{ .Title }}">
   <meta property="og:description" content="{{ $description }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  <meta property="og:image" content="{{ (index (.Params.images | default (slice "ridgeline.webp")) 0) | absURL }}">
+  <meta property="og:image" content="{{ (index (.Params.images | default (slice "manuscript-pages.webp")) 0) | absURL }}">
   <link rel="alternate" type="application/rss+xml" title="unofficialism" href="{{ "index.xml" | relURL }}">
   <link rel="icon" href="/book.svg">
   <link rel="preload" href="/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>

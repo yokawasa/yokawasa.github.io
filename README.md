@@ -48,4 +48,4 @@ hugo server -D
 hugo --minify
 ```
 
-The layouts in `layouts/` and `assets/manuscript.css` control the design. The bundled PaperMod files still provide RSS and Markdown image rendering. Newsreader is served locally under the [SIL Open Font License](static/fonts/Newsreader-LICENSE.txt). The alpine illustration was generated for this design.
+The layouts in `layouts/` and `assets/manuscript.css` control the design. The bundled PaperMod files still provide RSS and Markdown image rendering. Newsreader is served locally under the [SIL Open Font License](static/fonts/Newsreader-LICENSE.txt). The manuscript illustration was generated for this design.
