@@ -1,26 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Feedparser on unofficialism</title>
+    <title>Feedparser on Yoichi Kawasaki</title>
     <link>https://yokawasa.github.io/tags/feedparser/</link>
-    <description>Recent content in Feedparser on unofficialism</description>
+    <description>Recent content in Feedparser on Yoichi Kawasaki</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <lastBuildDate>Sun, 21 Jun 2015 00:00:00 +0000</lastBuildDate><atom:link href="https://yokawasa.github.io/tags/feedparser/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>DocumentDB Python SDKとfeedparserで作る簡易クローラー</title>
+      <title>An RSS crawler with Python and DocumentDB</title>
       <link>https://yokawasa.github.io/posts/crawler-with-documentdb-python-sdk-and-feedparser/</link>
       <pubDate>Sun, 21 Jun 2015 00:00:00 +0000</pubDate>
       
       <guid>https://yokawasa.github.io/posts/crawler-with-documentdb-python-sdk-and-feedparser/</guid>
-      <description>DocumentDB Python SDKとfeedparserを使って簡易クローラーを作りましょうというお話。ここではDocumentDBをクローリング結果の格納先データストアとして使用する。クロール対象はAzure日本語ブログのRSSフィード、これをfeedparserを使ってドキュメント解析、必要データの抽出、そしてその結果を今回使用するpydocumentdbというDocumentDB Python SDKを使ってDocumentDBに格納するというワークフローになっている。
-DocumentDB Python SDK - pydocumentdb Azureで提供されているどのサービスにもあてはまることであるが、DocumentDBを操作するための全てのインターフェースはREST APIとして提供されておりREST APIを内部的に使用してマイクロソフト謹製もしくは個人のコントリビューションによる複数の言語のSDKが用意されている。その中でもpydocumentdbはPython用のDocumentDB SDKであり、オープンソースとしてソースコードは全てGithubで公開されている。
-pydocumentdbプロジェクトトップ(Github) pydocumentdbサンプルコード(Github) Azure DocumentDB REST API Reference Pre-Requirementsその１: Python実行環境とライブラリ 実行環境としてPython2.7系が必要となる。また、今回クローラーが使用しているDocumentDB Python SDKであるpydocumentdbとRSSフィード解析ライブラリfeedparserの２つのライブラリのインストールが必要となる。
-pydocumentdbインストール
-$ sudo pip install pydocumentdb feedparserインストール
-$ sudo pip install feedparser ちなみにpipがインストールされていない場合は下記の通りマニュアルもしくはインストーラーを使用してpipをインストールが必要となる
-pip マニュアルインストール
-# download get-pip.py $ wget https://bootstrap.pypa.io/get-pip.py # run the following (which may require administrator access) $ sudo python get-pip.py # upgrade pip $ sudo pip install -U pip インストーラーを使用</description>
+      <description>I wanted a collection of real articles that I could reuse for search experiments. The Japanese Azure blog already exposed them as a feed.</description>
     </item>
     
   </channel>

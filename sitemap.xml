@@ -2,19 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://yokawasa.github.io/about/</loc>
+    <lastmod>2026-12-27T22:40:54+00:00</lastmod>
+  </url><url>
+    <loc>https://yokawasa.github.io/projects/</loc>
+    <lastmod>2026-12-27T22:40:54+00:00</lastmod>
+  </url><url>
     <loc>https://yokawasa.github.io/search/</loc>
-    <lastmod>2026-12-26T09:10:58+00:00</lastmod>
+    <lastmod>2026-12-27T22:40:54+00:00</lastmod>
+  </url><url>
+    <loc>https://yokawasa.github.io/posts/</loc>
+    <lastmod>2026-12-27T22:40:54+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/</loc>
-    <lastmod>2026-12-26T09:10:58+00:00</lastmod>
+    <lastmod>2026-12-27T22:40:54+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/agent-skills/</loc>
     <lastmod>2026-12-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/claude/</loc>
-    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://yokawasa.github.io/posts/claude-cross-review-en/</loc>
     <lastmod>2026-12-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/code-review/</loc>
@@ -23,14 +29,11 @@
     <loc>https://yokawasa.github.io/tags/codex/</loc>
     <lastmod>2026-12-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/</loc>
-    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://yokawasa.github.io/tags/</loc>
     <lastmod>2026-12-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/postman-cli-completion/</loc>
-    <lastmod>2026-08-28T00:00:00+00:00</lastmod>
+    <loc>https://yokawasa.github.io/posts/claude-cross-review-en/</loc>
+    <lastmod>2026-12-26T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/cli/</loc>
     <lastmod>2026-08-28T00:00:00+00:00</lastmod>
@@ -41,20 +44,20 @@
     <loc>https://yokawasa.github.io/tags/postman/</loc>
     <lastmod>2026-08-28T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://yokawasa.github.io/posts/postman-cli-completion/</loc>
+    <lastmod>2026-08-28T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://yokawasa.github.io/tags/docker/</loc>
     <lastmod>2023-01-28T01:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/finch/</loc>
     <lastmod>2023-01-28T01:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/finched-rails-cli/</loc>
-    <lastmod>2023-01-28T01:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://yokawasa.github.io/tags/rails/</loc>
     <lastmod>2023-01-28T01:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/about/</loc>
-    <lastmod>2023-01-24T23:12:10+09:00</lastmod>
+    <loc>https://yokawasa.github.io/posts/finched-rails-cli/</loc>
+    <lastmod>2023-01-28T01:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/event/</loc>
     <lastmod>2022-05-01T09:00:00+00:00</lastmod>
@@ -236,10 +239,10 @@
     <loc>https://yokawasa.github.io/categories/kubernetes/</loc>
     <lastmod>2018-04-25T13:40:40+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/kubernetes-x-paas-noops-container-days-201804/</loc>
+    <loc>https://yokawasa.github.io/tags/open-service-broker/</loc>
     <lastmod>2018-04-25T13:40:40+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/tags/open-service-broker/</loc>
+    <loc>https://yokawasa.github.io/posts/kubernetes-x-paas-noops-container-days-201804/</loc>
     <lastmod>2018-04-25T13:40:40+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/azuremediaservices/</loc>
@@ -257,13 +260,13 @@
     <loc>https://yokawasa.github.io/tags/trafficmanager/</loc>
     <lastmod>2018-01-06T23:05:28+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/15min-elastic-stack-on-azure/</loc>
-    <lastmod>2018-01-01T11:14:17+00:00</lastmod>
-  </url><url>
     <loc>https://yokawasa.github.io/tags/azurediagnostics/</loc>
     <lastmod>2018-01-01T11:14:17+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/beats/</loc>
+    <lastmod>2018-01-01T11:14:17+00:00</lastmod>
+  </url><url>
+    <loc>https://yokawasa.github.io/posts/15min-elastic-stack-on-azure/</loc>
     <lastmod>2018-01-01T11:14:17+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/elasticsearch/</loc>
@@ -275,22 +278,22 @@
     <loc>https://yokawasa.github.io/tags/logstash/</loc>
     <lastmod>2018-01-01T11:14:17+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/azure-functions-app-development-with-python-experimental/</loc>
-    <lastmod>2017-12-29T17:13:02+00:00</lastmod>
-  </url><url>
     <loc>https://yokawasa.github.io/tags/azurefunctions/</loc>
     <lastmod>2017-12-29T17:13:02+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/serverless/</loc>
     <lastmod>2017-12-29T17:13:02+00:00</lastmod>
   </url><url>
+    <loc>https://yokawasa.github.io/posts/azure-functions-app-development-with-python-experimental/</loc>
+    <lastmod>2017-12-29T17:13:02+00:00</lastmod>
+  </url><url>
     <loc>https://yokawasa.github.io/tags/azuresearch/</loc>
     <lastmod>2017-10-22T13:35:42+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/tags/cosmosdb/</loc>
+    <loc>https://yokawasa.github.io/posts/building-full-text-search-application-using-azure-services/</loc>
     <lastmod>2017-10-22T13:35:42+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/building-full-text-search-application-using-azure-services/</loc>
+    <loc>https://yokawasa.github.io/tags/cosmosdb/</loc>
     <lastmod>2017-10-22T13:35:42+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/documentdb/</loc>
@@ -305,22 +308,22 @@
     <loc>https://yokawasa.github.io/tags/analyzer/</loc>
     <lastmod>2017-05-13T12:19:24+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/azure-search-analyzer-test-with-azure-search-ta/</loc>
-    <lastmod>2017-05-13T12:19:24+00:00</lastmod>
-  </url><url>
     <loc>https://yokawasa.github.io/posts/python-easter-egg/</loc>
     <lastmod>2017-05-13T10:22:30+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/categories/tips/</loc>
     <lastmod>2017-05-13T10:22:30+00:00</lastmod>
   </url><url>
+    <loc>https://yokawasa.github.io/posts/azure-search-analyzer-test-with-azure-search-ta/</loc>
+    <lastmod>2017-05-13T12:19:24+00:00</lastmod>
+  </url><url>
     <loc>https://yokawasa.github.io/categories/announcement/</loc>
     <lastmod>2017-02-05T16:12:24+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/azuresshconfig-has-been-dockerized/</loc>
+    <loc>https://yokawasa.github.io/tags/openssh/</loc>
     <lastmod>2017-02-05T16:12:24+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/tags/openssh/</loc>
+    <loc>https://yokawasa.github.io/posts/azuresshconfig-has-been-dockerized/</loc>
     <lastmod>2017-02-05T16:12:24+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/posts/logstash-plugins-for-azure-services/</loc>
@@ -356,10 +359,10 @@
     <loc>https://yokawasa.github.io/tags/azuremediaindexer/</loc>
     <lastmod>2016-11-06T17:13:12+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/tags/speech-to-text/</loc>
+    <loc>https://yokawasa.github.io/posts/azure-media-cognitive-demos-video-ocr-speech-to-text/</loc>
     <lastmod>2016-11-06T17:13:12+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/azure-media-cognitive-demos-video-ocr-speech-to-text/</loc>
+    <loc>https://yokawasa.github.io/tags/speech-to-text/</loc>
     <lastmod>2016-11-06T17:13:12+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/posts/azuresshconfig/</loc>
@@ -404,10 +407,10 @@
     <loc>https://yokawasa.github.io/tags/arm/</loc>
     <lastmod>2015-12-17T13:18:28+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/deploy-elasticsearch-cluster-in-azure-using-arm-template/</loc>
+    <loc>https://yokawasa.github.io/tags/azurecli/</loc>
     <lastmod>2015-12-17T13:18:28+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/tags/azurecli/</loc>
+    <loc>https://yokawasa.github.io/posts/deploy-elasticsearch-cluster-in-azure-using-arm-template/</loc>
     <lastmod>2015-12-17T13:18:28+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/kibana/</loc>
@@ -440,10 +443,10 @@
     <loc>https://yokawasa.github.io/tags/firefox/</loc>
     <lastmod>2015-08-18T11:16:03+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/tags/socks/</loc>
+    <loc>https://yokawasa.github.io/posts/accessing-private-resource-in-azure-vnet-via-socks-proxy/</loc>
     <lastmod>2015-08-18T11:16:03+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/accessing-private-resource-in-azure-vnet-via-socks-proxy/</loc>
+    <loc>https://yokawasa.github.io/tags/socks/</loc>
     <lastmod>2015-08-18T11:16:03+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/vpn/</loc>
@@ -455,9 +458,6 @@
     <loc>https://yokawasa.github.io/tags/appservices/</loc>
     <lastmod>2015-08-15T01:57:57+00:00</lastmod>
   </url><url>
-    <loc>https://yokawasa.github.io/posts/getting-resource-metrics-with-azure-insights-rest-api/</loc>
-    <lastmod>2015-08-15T01:57:57+00:00</lastmod>
-  </url><url>
     <loc>https://yokawasa.github.io/tags/azureinsights/</loc>
     <lastmod>2015-08-15T01:57:57+00:00</lastmod>
   </url><url>
@@ -465,6 +465,9 @@
     <lastmod>2015-08-15T01:57:57+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/monitoring/</loc>
+    <lastmod>2015-08-15T01:57:57+00:00</lastmod>
+  </url><url>
+    <loc>https://yokawasa.github.io/posts/getting-resource-metrics-with-azure-insights-rest-api/</loc>
     <lastmod>2015-08-15T01:57:57+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/resourcegroup/</loc>
@@ -488,13 +491,13 @@
     <loc>https://yokawasa.github.io/tags/pydocumentdb/</loc>
     <lastmod>2015-06-21T17:32:40+00:00</lastmod>
   </url><url>
+    <loc>https://yokawasa.github.io/posts/putting-wikipedia-data-into-azure-search/</loc>
+    <lastmod>2015-06-09T08:33:23+00:00</lastmod>
+  </url><url>
     <loc>https://yokawasa.github.io/tags/perl/</loc>
     <lastmod>2015-06-09T08:33:23+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/wikipedia/</loc>
-    <lastmod>2015-06-09T08:33:23+00:00</lastmod>
-  </url><url>
-    <loc>https://yokawasa.github.io/posts/putting-wikipedia-data-into-azure-search/</loc>
     <lastmod>2015-06-09T08:33:23+00:00</lastmod>
   </url><url>
     <loc>https://yokawasa.github.io/tags/curl/</loc>

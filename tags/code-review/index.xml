@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Code-Review on unofficialism</title>
+    <title>Code-Review on Yoichi Kawasaki</title>
     <link>https://yokawasa.github.io/tags/code-review/</link>
-    <description>Recent content in Code-Review on unofficialism</description>
+    <description>Recent content in Code-Review on Yoichi Kawasaki</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://yokawasa.github.io/tags/code-review/index.xml" rel="self" type="application/rss+xml" />
@@ -13,8 +13,7 @@
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>https://yokawasa.github.io/posts/claude-cross-review-en/</guid>
-      <description>I built an Agent Skill, claude-cross-review, that lets Codex ask Claude Code for a code review. Claude Code reads the diff you select and returns its findings. Codex then checks those findings against your local code and tests. You can read the results in chat, or leave them as review comments on a pull request.
-What it does and why it helps After Codex implements a change, I sometimes want a different model to look at the diff.</description>
+      <description>Even when the tests pass, I want a second opinion on the assumptions behind a change. Then I want to check that opinion against the code.</description>
     </item>
     
   </channel>
