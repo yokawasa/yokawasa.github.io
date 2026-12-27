@@ -2,7 +2,7 @@
 {{ $post := eq .Section "posts" }}
 <article class="page">
   {{ if $post }}
-  <div class="byline"><a href="/posts/">unofficialism</a> · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time> {{ if not .Params.english }}· {{ .ReadingTime }} min read{{ end }}</div>
+  <div class="byline"><a href="/posts/">unofficialism</a> · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></div>
   {{ end }}
   <h1>{{ .LinkTitle }}</h1>
   {{ if and $post .Description (not .Params.english) }}<p class="standfirst">{{ .Description }}</p>{{ end }}
