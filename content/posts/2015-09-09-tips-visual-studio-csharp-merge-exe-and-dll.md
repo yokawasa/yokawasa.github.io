@@ -10,7 +10,9 @@ tags:
 - CSharp
 - VisualStduio
 - ILMerge
-title: Static linking DLL to EXE in C Sharp
+title: "Packaging a C# program as one executable"
+description: "I wanted to distribute a console program without asking people to keep track of a directory of DLLs."
+english: "For the .NET project in this example, ILMerge combined the managed assemblies. Adding the merge to MSBuild made packaging part of the build, so the file I needed was ready every time."
 ---
 
 **Q1. C Sharpでexeに複数DLLをスタティックリンクさせて１ファイルにすることはできますか？**

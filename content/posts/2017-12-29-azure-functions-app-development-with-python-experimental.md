@@ -11,7 +11,9 @@ tags:
 - Python
 - AzureFunctions
 - Serverless
-title: Azure Functions Python Programming  - Experimental
+title: "Working with experimental Python support in Azure Functions"
+description: "The hardest part of trying Python on Azure Functions in 2017 was figuring out what the hosting environment would actually run."
+english: "I documented the runtime version, module installation, and hosting plan together. Reproducing a local example in the service meant checking all three, including how a cold start affected the application."
 ---
 
 今年もあと少し。ほぼ趣味の範囲を超えないレベルで今年取り組んだテーマの１つにAzure Functions with Pythonがある。あまり情報が無い中、興味本位でサンプルコードを作っては動かして試して得られた情報をシコシコとGithubに上げているうちにナレッジが溜まって来た。それほど多くはないと思うがPythonでAzure Functionsアプリを作りたいという人もいると思うのでノウハウをブログにまとめておく。いきなり水を差すようではあるが、現時点（2017年12月）ではAzure FunctionsのPythonサポータビリティはExperimental（実験的サポート）でありプロダクション向きではない状況であるので、ホントにPythonが好きな人がOn your own riskで楽しんでいただければと思う。

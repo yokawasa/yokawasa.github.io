@@ -13,7 +13,9 @@ tags:
 - AzureMediaServices
 - AzureMediaAnalytics
 - OCR
-title: Video OCR using Azure Media & Cognitive
+title: "Searching video by what appears on screen"
+description: "A presenter can show a word on a slide without ever saying it. Speech recognition alone would leave that moment out of the index."
+english: "I extracted the visible text with optical character recognition, converted it to timed captions, and indexed those captions. I could then use a word on a slide to find its place in the video."
 ---
 
 OCRとはOptical Character Recognitionの略で日本語にすると光学文字認識と訳されており、ざっくりと画像の中の文字をテキストに変換する技術のことを指す。テキストに変換されるということは勘が鋭い皆さんはお気づきだと思うが、テキストの全文検索であったり、テキストから音声への変換、さらには機械翻訳を使って多言語への変換といった展開が考えられる。そんな可能性を秘めたOCRであるが、ここではそのOCRの技術を使ってビデオファイルから抽出したテキストデータを元にビデオに字幕表示したり、動画中に表示される文字を全文検索をするデモを紹介したい。内容的には「[Azure Media & Cognitiveデモ:Speech-To-Text](http://unofficialism.info/posts/azure-media-cognitive-demos-video-ocr-speech-to-text/)」で紹介したデモのOCR版といったところ。

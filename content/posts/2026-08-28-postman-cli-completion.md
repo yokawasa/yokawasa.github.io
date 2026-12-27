@@ -8,6 +8,8 @@ tags:
 - postman
 - cli
 - completion
+linkTitle: "Tab completion for the Postman CLI"
+description: "I kept reaching for the same help command, so I taught my shell to finish it for me."
 title: An unofficial tab completion for the Postman CLI
 ---
 

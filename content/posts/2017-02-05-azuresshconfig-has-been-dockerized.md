@@ -12,7 +12,9 @@ tags:
 - openssh
 - docker
 - Container
-title: azuresshconfig has been dockerized
+title: "Running azuresshconfig in Docker"
+description: "I wanted another way to run the tool that updates SSH host entries from Azure. Packaging its dependencies in a container made the same command easier to reproduce."
+english: "The Dockerfile and example invocation show what belongs in the image and which configuration still has to come from the machine running it."
 ---
 
 UPDATED 2017-02-15: changed docker run command example due to [Issue#4](https://github.com/yokawasa/azure-ssh-config/issues/4)

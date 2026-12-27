@@ -1,0 +1,16 @@
+{{ define "main" }}
+<section class="archive">
+  {{ if .IsSection }}<div class="label">Writing</div>{{ else }}<a class="action" href="/posts/">← All writing</a>{{ end }}
+  <h1>{{ .Title }}</h1>
+  {{ if .IsSection }}<p>Essays and notes by Yoichi Kawasaki. <a href="/tags/">Browse by topic</a> or <a href="/search/">search the archive</a>.</p>{{ end }}
+  {{ $pager := .Paginate .RegularPages.ByDate.Reverse }}
+  {{ range $pager.Pages }}{{ partial "entry.html" . }}{{ end }}
+  {{ if gt $pager.TotalPages 1 }}
+  <nav class="pager" aria-label="Pages">
+    {{ with $pager.Prev }}<a href="{{ .URL }}">← Newer</a>{{ end }}
+    <span>{{ $pager.PageNumber }} of {{ $pager.TotalPages }}</span>
+    {{ with $pager.Next }}<a href="{{ .URL }}">Older →</a>{{ end }}
+  </nav>
+  {{ end }}
+</section>
+{{ end }}

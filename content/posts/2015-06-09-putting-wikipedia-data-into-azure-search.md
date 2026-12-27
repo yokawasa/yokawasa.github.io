@@ -10,7 +10,9 @@ tags:
 - AzureSearch
 - wikipedia
 - perl
-title: Wikipediaデータベースを元にAzure Searchインデックスを生成する
+title: "Building an Azure Search index from Wikipedia"
+description: "A handful of documents can make a search demo look deceptively simple. Wikipedia gave me enough material to test the work of loading the index itself."
+english: "I converted the XML dump into batches of JSON and submitted them one file at a time. With nearly ten thousand files, the time it took to load them became part of the design."
 ---
 
 Wikipediaのコンテンツは Creative Commons Licenseおよび GNU Free Documentation Licenseの下にライセンスされておりWikipedia財団は再配布や再利用のために惜しげもなくこの貴重なデータベースのダンプファイル（XMLファイル）を一般提供している。全文検索の検証で大量のデータが必要なときこのWikipediaのような生きたデータを使えるのは非常に有りがたい。これはこのWikipediaデータベースダンプ（日本語）を元にAzure Searchインデックスを生成してみましょうというお話。

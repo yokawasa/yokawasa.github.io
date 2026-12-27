@@ -11,7 +11,9 @@ tags:
 - AzureSearch
 - DocumentDB
 - Crawler
-title: DocumentDBをAzure Searchのデータソースとして利用する
+title: "Using DocumentDB as an Azure Search data source"
+description: "Should a crawler have to know how a search index works? I tried letting the indexer fetch changes from the database on a schedule."
+english: "I mapped the fields of the stored articles to the search schema and checked that updates reached the index. This left the crawler with one job, collecting articles, and gave the indexer responsibility for keeping search up to date."
 ---
 
 Azure Searchのインデックス更新方法には大きく分けてPUSHとPULLの２種類ある。PUSHは直接Indexing APIを使ってAzure SearchにコンテンツをPOSTして更新。PULLは特定データソースに対してポーリングして更新で、Azure Searchの場合、DocumentDBとSQL Databaseの2種類のデータソースを対象にワンタイムもしくは定期的なスケジュール実行が可能となっている。ここではDocumentDBをデータソースとしてインデックスを更新する方法を紹介する。

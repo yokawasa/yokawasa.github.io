@@ -11,7 +11,9 @@ tags:
 - curl
 - API
 - JSON
-title: cUrlコマンドで始める簡単Azure Search
+title: "Getting started with Azure Search using curl"
+description: "I wanted to see the smallest exchange that would turn a document into a search result. With curl, I could inspect each request directly."
+english: "I created an index, added a document, and searched for it. Keeping those three requests separate made it easy to see whether a problem came from the schema, the upload, or the query."
 ---
 
 cUrlはUNIX/Linux系では有名なURLを使ったデータ送受信コマンドで手軽にREST系処理を実行するときにとても重宝している。そんなcUrlコマンドを使ってAzure Searchをお手軽に使ってみようというお話。

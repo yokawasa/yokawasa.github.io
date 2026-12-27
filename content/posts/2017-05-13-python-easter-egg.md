@@ -8,7 +8,9 @@ published: true
 status: publish
 tags:
 - Python
-title: Python Easter Egg
+title: "The story behind Python’s import this"
+description: "Typing “import this” in Python prints The Zen of Python. What made me curious was how a conference slogan ended up in the interpreter."
+english: "Barry Warsaw’s account traces the joke from a T-shirt idea to a tiny module quietly added to Python. It’s a lovely example of the community’s sense of humor surviving in the software itself."
 ---
 
 Python Easter Egg = Pythonの隠しクレジットとはいってもPython基礎本などでよく紹介されているものなので既にご存知かもしれないが背景が面白いのでここで紹介。

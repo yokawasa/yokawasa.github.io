@@ -12,7 +12,9 @@ tags:
 - AzureMediaServices
 - AzureMediaAnalytics
 - CognitiveServices
-title: Detecting faces in Video contents using Azure Cognitive Services Face API
+title: "Finding where a person appears in a video"
+description: "My earlier experiments used words to navigate recordings. This demo explored how a viewer could find a person’s appearance in the same timeline."
+english: "I associated results from sampled frames with their playback times and wrote the matches as timed captions. Sampling sets a limit on the result. A brief appearance between frames can be missed."
 ---
 
 過去に本ブログでビデオコンテンツを切り口とした[音声認識](http://unofficialism.info/posts/azure-media-cognitive-demos-video-ocr-speech-to-text/)や[OCR](http://unofficialism.info/posts/azure-media-cognitive-demos-video-ocr/)技術を利用したデモを紹介したが、ここではビデオコンテンツの中の人物出現箇所に連動して人物名を字幕で表示させるデモとその実装方法を紹介したい。人物識別にはAzureのCognitive ServicesのFace APIを使っていて、これで動画の中に出現する顔の検出を行い、予め登録している人物リストとのマッチングにより実現している。

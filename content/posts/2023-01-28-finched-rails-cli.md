@@ -8,7 +8,9 @@ tags:
 - finch
 - docker
 - rails
-title: Finched Rails CLI makes it a breeze to try out Rails withough installing anything but Finch
+linkTitle: "Trying Rails with nothing but Finch"
+description: "I already had a container runtime on my Mac. Could I start a Rails app without installing anything else?"
+title: Finched Rails CLI makes it a breeze to try out Rails without installing anything but Finch
 ---
 
 ![](/assets/20230128-finched-rails.png)

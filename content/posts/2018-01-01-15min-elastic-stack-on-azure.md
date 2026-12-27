@@ -13,7 +13,9 @@ tags:
 - beats
 - AzureDiagnostics
 - ElasticStack
-title: 15分でお届けするElastic Stack on Azure設計・構築ノウハウ
+title: "Designing an Elastic Stack deployment on Azure"
+description: "I had fifteen minutes at Elastic{ON} Tour Tokyo to talk through a deployment. These notes cover the decisions that needed more time."
+english: "Choosing the VMs was only the start. Disk capacity, availability, network rules, and the paths for diagnostic logs and metrics all affected what the cluster could do once it was running."
 ---
 
 **UPDATED on Feb 3, 2018 - [Elastic社イベントサイト](https://www.elastic.co/elasticon/tour/2017/tokyo)を追加**
