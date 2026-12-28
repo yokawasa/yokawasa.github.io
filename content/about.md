@@ -16,6 +16,8 @@ I publish code on [GitHub](https://github.com/yokawasa) and slides on [Speaker D
 
 I share everyday thoughts and observations on [X](https://x.com/yokawasa). I write articles in Japanese on [Qiita](https://qiita.com/yokawasa) and [note](https://note.com/yokawasa).
 
+You can find books and magazines I’ve contributed to on my [Amazon author page](https://www.amazon.co.jp/stores/author/B09Q6FGZVZ/).
+
 For more about my professional background, see my [LinkedIn profile](https://www.linkedin.com/in/yokawasa/).
 
 You can reach me on [LinkedIn](https://www.linkedin.com/in/yokawasa/), [X](https://x.com/yokawasa), or by email at `yokawasa [at] gmail.com`. I write here in a personal capacity.
