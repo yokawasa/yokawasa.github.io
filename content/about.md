@@ -4,7 +4,7 @@ description: "I’m Yoichi Kawasaki, based in Tokyo. This is where I share what 
 ---
 I’m Yoichi Kawasaki. This is where I share what I’m building and what’s on my mind. In [unofficialism](/posts/), I write about the questions that get me started, the decisions I make along the way, and what I learn from them.
 
-I’m based in Tokyo. I write code, work as a technology evangelist, and advise startups on technical decisions. I also write books and articles.
+I’m based in Tokyo. I write code, explore how things work, share what I learn, and help others solve problems. I also write books and articles.
 
 Away from the keyboard, I enjoy hiking in the Japanese Alps and camping.
 
