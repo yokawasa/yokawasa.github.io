@@ -91,7 +91,7 @@ footer, footer nav { font-size: 14px }
 .archive h1,.page h1 { margin: 23px 0 34px }
 .archive p,.archive label { font-size: 19px }
 .archive .entry { font-size: 23px }
-.archive p a, .prose a,.topics a,.byline a:hover,.kicker a:hover,.terms a:hover {
+.author p a, .archive p a, .prose a,.topics a,.byline a:hover,.kicker a:hover,.terms a:hover {
   color: var(--rust);
   text-decoration: underline;
   text-underline-offset: .17em;

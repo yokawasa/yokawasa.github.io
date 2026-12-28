@@ -38,7 +38,9 @@ For Japanese articles already in the archive, `description` and `english` form a
 
 ## Edit other pages
 
-The author paragraph is in [content/_index.md](content/_index.md). Edit [About](content/about.md), [Talks and publications](content/works.md), and [Projects](content/projects.md) directly. These pages are curated by hand.
+Edit [About](content/about.md) to update both the About page and “About the author” on the home page. Keep `<!--more-->` on its own line between paragraphs. Hugo displays everything above it on the home page and the full text on About. Move the marker to change the length of the introduction.
+
+Edit [Talks and publications](content/works.md) and [Projects](content/projects.md) directly.
 
 ## Preview and check
 

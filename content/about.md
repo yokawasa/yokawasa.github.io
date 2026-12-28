@@ -8,6 +8,8 @@ I’m based in Tokyo. I write code, work as a technology evangelist, and advise 
 
 Away from the keyboard, I enjoy hiking in the Japanese Alps and camping.
 
+<!--more-->
+
 ## Find me elsewhere
 
 I publish code on [GitHub](https://github.com/yokawasa) and slides on [Speaker Deck](https://speakerdeck.com/yokawasa) and [SlideShare](https://www.slideshare.net/yokawasa/presentations).

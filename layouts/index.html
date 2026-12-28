@@ -22,9 +22,11 @@
     {{ partial "entry.html" . }}
   {{ end }}
 </section>
+{{ with site.GetPage "/about" }}
 <section class="author">
   <h2>About the author</h2>
-  {{ .Content }}
-  <a class="action" href="/about/">More about me <span aria-hidden="true">→</span></a>
+  {{ .Summary }}
+  <a class="action" href="{{ .RelPermalink }}">More about me <span aria-hidden="true">→</span></a>
 </section>
+{{ end }}
 {{ end }}
