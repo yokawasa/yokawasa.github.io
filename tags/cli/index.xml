@@ -6,7 +6,16 @@
     <description>Recent content in Cli on Yoichi Kawasaki</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 28 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://yokawasa.github.io/tags/cli/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://yokawasa.github.io/tags/cli/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why I built dtx to keep API keys out of my shell</title>
+      <link>https://yokawasa.github.io/posts/dtx/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://yokawasa.github.io/posts/dtx/</guid>
+      <description>I wanted to use staging credentials for a single test run and keep dev as my default. A small CLI built on dotenvx lets me do both.</description>
+    </item>
+    
     <item>
       <title>An unofficial tab completion for the Postman CLI</title>
       <link>https://yokawasa.github.io/posts/postman-cli-completion/</link>
