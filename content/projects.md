@@ -2,6 +2,12 @@
 title: Projects
 description: The problems behind a few of my open source projects.
 ---
+## dtx
+
+I wanted to run a test with my staging API key without exporting it to my shell. I built dtx on top of dotenvx so I could choose an environment and pass its secrets to a single command.
+
+[Source code](https://github.com/yokawasa/dtx) · [Why I built it](/posts/dtx/)
+
 ## Claude cross-review
 
 After Codex writes a change, I sometimes want a second model to question its assumptions. This skill sends a selected diff to Claude Code and lets Codex check the findings against the code and tests.
